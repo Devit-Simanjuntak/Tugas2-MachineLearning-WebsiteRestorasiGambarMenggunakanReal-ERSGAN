@@ -4,7 +4,7 @@ __pycache__/
 venv/
 .env
 
-# Node.js / React
+# Node.js
 node_modules/
 dist/
 .DS_Store
@@ -12,12 +12,13 @@ dist/
 # Docker
 .dockerignore
 
-# Model Weights (File besar sebaiknya didownload otomatis oleh script, bukan di-upload)
+# Model & Data (Jangan upload file besar/hasil tes)
 *.pth
 backend/weights/
-
-# Hasil Upload User (Jangan upload foto tes)
 backend/static/uploads/*
 backend/static/results/*
 !backend/static/uploads/.gitkeep
 !backend/static/results/.gitkeep
+
+# Editor
+.vscode/
